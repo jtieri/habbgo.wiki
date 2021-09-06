@@ -1,6 +1,6 @@
-Welcome to the HabbGo wiki!
-
 # Welcome
+
+Welcome to the HabbGo wiki!
 
 Write up a bit about the intentions of the project, the wiki, mission statement, and tips/guides on helping
 
