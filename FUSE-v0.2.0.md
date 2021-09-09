@@ -116,6 +116,13 @@ Desc: Found in Login Handler Class.
 Payload: 
 ```
 
+### [212] - GET_AVAILABILITY_TIME
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
+```
+
 ### [228] - GET_SOUND_SETTING
 ```
 Base64 Header: 
@@ -265,4 +272,39 @@ Payload:
 Base64 Header: 
 Desc: Found in Login Handler Class.
 Payload:
+```
+
+### [290] - AvailabilityStatus
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
+```
+
+### [291] - InfoHotelClosing
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
+```
+
+### [292] - InfoHotelClosed
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
+```
+
+### [293] - AvailabilityTime
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
+```
+
+### [294] - LoginFailedHotelClosed
+```
+Base64 Header: 
+Desc: Found in Opening Hours Handler Class. 
+Payload: 
 ```
