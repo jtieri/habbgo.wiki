@@ -11,61 +11,258 @@ Payload:
 
 # Incoming [client->server]
 
+### [4] - TRY_LOGIN 
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [5] - VERSIONCHECK
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [6] - UNIQUEID
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [7] - GET_INFO
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [8] - GET_CREDITS
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [47] - GET_PASSWORD
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [58] - LANGCHECK
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [105] - BTCKS
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [157] - GETAVAILABLEBADGES
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [181] - GET_SESSION_PARAMETERS
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [196] - PONG
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [202] - GENERATEKEY 
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [204] - SSO
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [206] - INIT_CRYPTO
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [207] - SECRETKEY
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [228] - GET_SOUND_SETTING
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
+### [229] - SET_SOUND_SETTING - 229
+```
+Base64 Header: 
+Desc: Found in Login Handler Class. 
+Payload: 
+```
+
 # Outgoing [server->client]
+
+### [-1] - Disconnect
+```
+Base64 Header: ??
+Desc: Found in Login Handler Class. This packet is sent from the client to signal a disconnected session/connection.
+Payload: Empty
+```
 
 ### [0] - Hello
 ```
 Base64 Header: @@
-Desc:
-Payload:
+Desc: Found in Login Handler Class. This packet is sent from the server to initialize handshake; it begins the encryption initialization
+      stage of handshake.
+Payload: Empty
 ```
 
 ### [1] - SecretKey
 ```
 Base64 Header: @A
-Desc:
+Desc: Found in Login Handler Class.
 Payload:
 ```
 
-# List of all packets (working through this)
-server->client
-----------------------------
-  -1, Disconnect
-  0, Hello
-  1, SecretKey
-  2, Rights
-  3, LoginOK
-  5, UserObj
-  33, Err
-  35, UserBanned
-  50, Ping
-  52, EPSnotify
-  139, SystemBroadcast
-  141, CheckSum
-  161, ModAlert
-  229, AvailableBadges
-  257, SessionParameters
-  277, CryptoParameters
-  278, EndCrypto
-  287, HotelLogout
-  308, SoundSetting
-  
-  client->server
-  ------------------------
-  TRY_LOGIN - 4
-  VERSIONCHECK - 5
-  UNIQUEID - 6
-  GET_INFO - 7
-  GET_CREDITS - 8
-  GET_PASSWORD - 47
-  LANGCHECK - 58
-  BTCKS - 105
-  GETAVAILABLEBADGES - 157
-  GET_SESSION_PARAMETERS - 181
-  PONG - 196
-  GENERATEKEY - 202
-  SSO - 204
-  INIT_CRYPTO - 206
-  SECRETKEY - 207
-  GET_SOUND_SETTING - 228
-  SET_SOUND_SETTING - 229
+### [2] - Rights
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [3] - LoginOK
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+
+### [5] - UsrObj
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [33] - Err
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [35] - UserBanned
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [50] - Ping
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [52] - EPSNotify
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [139] - SystemBroadcast
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [141] - CheckSum
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [161] - ModAlert
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [229] - AvailableBadges
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [257] - SessionParameters
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [277] - CryptoParameters
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [278] - EndCrypto
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [287] - HotelLogout
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
+
+### [308] - SoundSetting
+```
+Base64 Header: 
+Desc: Found in Login Handler Class.
+Payload:
+```
