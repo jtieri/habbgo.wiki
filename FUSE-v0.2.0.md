@@ -137,6 +137,14 @@ Desc: Found in Login Handler Class.
 Payload: 
 ```
 
+`[1170] - VERSIONCHECK`
+```
+Base64 Header: RR
+Desc: Found in Login Handler Class.
+Payload:[#integer:getIntVariable("client.version.id"), #string:tClientURL, #string:tExtVarsURL]
+        e.g. (from v26) YdA@@@Vexternal_variables.txt
+```
+
 # Outgoing [server->client]
 
 ### [-1] - Disconnect
