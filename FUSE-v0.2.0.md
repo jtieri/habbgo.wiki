@@ -10,11 +10,11 @@ Payload:
 ```
 
 # Tmp List of Packets
-GET_FURNI_RECYCLER_CONFIGURATION - 222 - C^  (Recycler Handler)
-GET_FURNI_RECYCLER_STATUS        - 223 - C_  (Recycler Handler)
-SCR_GET_USER_INFO                - 26  - @Z  (Club Handler)
-MESSENGERINIT                    - 1   - @L  (Messenger Handler)
-GETUSERFLATCATS                  - 151 - BW  (Navigator Handler)
+GET_FURNI_RECYCLER_CONFIGURATION - 222 - C^  (Recycler Handler)  
+GET_FURNI_RECYCLER_STATUS        - 223 - C_  (Recycler Handler)  
+SCR_GET_USER_INFO                - 26  - @Z  (Club Handler)  
+MESSENGERINIT                    - 1   - @L  (Messenger Handler)  
+GETUSERFLATCATS                  - 151 - BW  (Navigator Handler)  
 
 # Incoming [client->server]
 
