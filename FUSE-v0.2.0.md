@@ -15,6 +15,40 @@ GET_FURNI_RECYCLER_STATUS        - 223 - C_  (Recycler Handler)
 SCR_GET_USER_INFO                - 26  - @Z  (Club Handler)  
 MESSENGERINIT                    - 1   - @L  (Messenger Handler)  
 GETUSERFLATCATS                  - 151 - BW  (Navigator Handler)  
+SBUSYF - 13   
+SUSERF - 16   
+SRCHF - 17    
+GETFVRF - 18   
+ADD_FAVORITE_ROOM - 19   
+DEL_FAVORITE_ROOM - 20   
+GETFLATINFO - 21   
+DELETEFLAT - 23   
+UPDATEFLAT - 24   
+SETFLATINFO - 25   
+NAVIGATE - 150   
+GETUSERFLATCATS - 151   
+GETFLATCAT - 152   
+SETFLATCAT - 153   
+GETSPACENODEUSERS - 154   
+REMOVEALLRIGHTS - 155   
+GETPARENTCHAIN - 156       
+ 16 - #handle_flat_results   
+   33 - #handle_error   
+   54 - #handle_flatinfo   
+   55 - #handle_flat_results   
+   57 - #handle_noflatsforuser   
+   58 - #handle_noflats   
+   61 - #handle_favouriteroomresults   
+   130 - #handle_flatpassword_ok   
+   220 - #handle_navnodeinfo   
+   221 - #handle_userflatcats   
+   222 - #handle_flatcat   
+   223 - #handle_spacenodeusers   
+   224 - #handle_cantconnect   
+   225 - #handle_success   
+   226 - #handle_failure   
+   227 - #handle_parentchain   
+   286 - #handle_roomforward   
 
 # Incoming [client->server]
 
